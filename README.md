@@ -145,6 +145,7 @@ predicting all four generalized stress intensity factors simultaneously.
 # Dataset Generation
 
 Three datasets were generated using high-fidelity XIGA simulations.
+<img width="757" height="237" alt="image" src="https://github.com/user-attachments/assets/dd20038f-87c5-4f51-ab27-9deec44ca793" />
 
 ---
 
@@ -163,12 +164,6 @@ Used for:
 - Magnetic loading
 - Material gradation
 
-### 📷 Figure Placeholder
-
-```markdown
-![Centre Crack Geometry](images/centre_crack.png)
-```
-
 ---
 
 ## 2️⃣ Left Displaced Crack Dataset
@@ -178,12 +173,6 @@ Introduces spatial asymmetry by shifting crack location.
 ### Purpose:
 - Evaluate generalization capability
 - Study geometric sensitivity
-
-### 📷 Figure Placeholder
-
-```markdown
-![Displaced Crack Geometry](images/displaced_crack.png)
-```
 
 ---
 
@@ -199,12 +188,6 @@ Additional inputs:
 - Enable prediction for arbitrary crack locations
 - Improve spatial generalization
 
-### 📷 Figure Placeholder
-
-```markdown
-![Position Aware Dataset](images/position_dataset.png)
-```
-
 ---
 
 # Machine Learning Model
@@ -216,6 +199,7 @@ Additional inputs:
 ```text
 7 → 128 → 128 → 128 → 4
 ```
+<img width="363" height="445" alt="image" src="https://github.com/user-attachments/assets/b1fb77ca-2e5f-4fde-8135-38911d94cd08" />
 
 ### Activation Function
 - ReLU
@@ -241,11 +225,7 @@ Additional inputs:
 - Hidden layer width
 - Optimizer configuration
 
-### 📷 Figure Placeholder
-
-```markdown
-![Hyperparameter Heatmap](images/hyperparameter_heatmap.png)
-```
+<img width="489" height="236" alt="image" src="https://github.com/user-attachments/assets/6383be99-9f04-4bf5-a87b-860487aaa5da" />
 
 ---
 
@@ -261,9 +241,7 @@ The following optimizers were evaluated:
 
 ### 📷 Figure Placeholder
 
-```markdown
-![Optimizer Comparison](images/optimizer_comparison.png)
-```
+<img width="584" height="365" alt="image" src="https://github.com/user-attachments/assets/76007b23-35cd-4594-bdee-10b5f21e9a59" />
 
 ---
 
@@ -288,11 +266,7 @@ The trained ANN achieved strong predictive performance across all generalized SI
 
 # 📉 Actual vs Predicted Results
 
-### 📷 Figure Placeholder
-
-```markdown
-![Actual vs Predicted](images/actual_vs_predicted.png)
-```
+<img width="606" height="468" alt="image" src="https://github.com/user-attachments/assets/dc7c0833-2632-45c9-9d75-b5608a1f582a" />
 
 ---
 
@@ -312,12 +286,6 @@ Tree-based models struggle with:
 - continuously differentiable relationships
 
 ANN significantly outperformed both baseline models.
-
-### 📷 Figure Placeholder
-
-```markdown
-![Model Comparison](images/model_comparison.png)
-```
 
 ---
 
@@ -350,17 +318,11 @@ Strongly influenced by:
 
 # 📷 SHAP Visualization Placeholders
 
-```markdown
-![SHAP Beeswarm](images/shap_beeswarm.png)
-```
+<img width="761" height="515" alt="image" src="https://github.com/user-attachments/assets/d7323e61-6d5c-4c53-b347-3343fea7ea93" />
 
-```markdown
-![SHAP Heatmap](images/shap_heatmap.png)
-```
+<img width="495" height="314" alt="image" src="https://github.com/user-attachments/assets/c6fa8362-bcba-496e-af1c-00b7b8b75654" />
 
-```markdown
-![SHAP Waterfall](images/shap_waterfall.png)
-```
+<img width="805" height="594" alt="image" src="https://github.com/user-attachments/assets/34c751f0-5b0b-4627-8d59-745c7a70ef79" />
 
 ---
 
@@ -464,11 +426,11 @@ You can directly load the saved model and scaling vectors to:
 
 # 👨‍💻 Authors
 
-### Ayush Soni
+### Bishwamohan Jena
 B.Tech Mechanical Engineering  
 Indian Institute of Technology Patna
 
-### Bishwamohan Jena
+### Ayush Soni
 B.Tech Mechanical Engineering  
 Indian Institute of Technology Patna
 
